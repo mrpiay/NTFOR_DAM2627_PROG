@@ -41,7 +41,7 @@
 
 ### Estructura del programa, proyectos, entorno y compilación
 
-**4.** En «Java 0», `Principal` está en el paquete `dam` y se compila con `javac -d bin src/dam/*.java`. Desde la carpeta del proyecto, se ejecuta con `java -cp bin Principal`.
+**4.** Una clase `Principal` está en el paquete `dam` y se compila con `javac -d bin src/dam/*.java`. Desde la carpeta del proyecto, se ejecuta con `java -cp bin Principal`.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
@@ -147,7 +147,7 @@ for (int i = 0; i < notas.length; i++) {
 
 ### Probar un programa
 
-**12.** Para probar `buscarPosNombre` de «CSV notas», basta con probar nombres que están en la lista.
+**12.** `buscarPosNombre(String[] nombres, String nombre)` devuelve la posición de `nombre` en `nombres`, sin distinguir mayúsculas ni espacios, o `-1` si no está. Para probarlo, basta con probar nombres que están en la lista.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
