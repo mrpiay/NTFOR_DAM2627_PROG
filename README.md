@@ -6,6 +6,8 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 
 | Fecha | Qué cambia |
 |---|---|
+| 29 nov | Simulacro del examen parcial (P2), con las respuestas debajo de cada pregunta: un banco de preguntas como las del examen para repasar ([programacion/simulacro-P2-PROG.md](programacion/simulacro-P2-PROG.md)) |
+| 29 nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
 | 27 nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)) |
 | 26 nov | Repaso de expresiones regulares y arrays: ejercicios resueltos y un proyecto para continuar ([2026_11_23-27/actividades/ejercicios-regex.md](2026_11_23-27/actividades/ejercicios-regex.md)) |
 | 23 nov | Soluciones de los cuestionarios C2 y C3 y el proyecto «CSV notas» completo ([2026_11_09-13/soluciones](2026_11_09-13/soluciones) y [2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
@@ -14,8 +16,6 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 | 17 nov | Semana del 23 al 27, de repaso: la guía de **ValoraPROG**, un programa en Java con menú en la terminal, de principio a fin ([2026_11_23-27](2026_11_23-27)) |
 | 16 nov | Los **cuestionarios (C)** son requisito de la **autoevaluación (R)**: sin todos los cuestionarios entregados, la autoevaluación (R) es un 0 |
 | 16 nov | La **autoevaluación (R)**, el 10 % de la nota, pasa a ser una sola, la semana del examen final: una [plantilla](programacion/autoevaluacion-1a.xlsx) en Teams con el nivel y el tipo de fallo de cada tema, los hábitos de estudio y una reflexión sobre qué hacer para mejorar. Sustituye a la revisión de cada cuestionario y examen ([cómo se califica](programacion/1a-evaluacion.md#rúbricas)) |
-| 13 nov | Semana del 16 al 20: se termina «CSV notas» y se ven las expresiones regulares, con apuntes, una actividad corta y el cuestionario C3. El C2 se entrega con el C3, el lunes 23; la semana del 23 al 27 es de repaso ([2026_11_16-20](2026_11_16-20)) |
-| 11 nov | Nuevas fechas de exámenes: un solo examen parcial (**P2**, miércoles 2 de diciembre) con todo lo de la evaluación que no evaluó Julia, y el examen final (**F**) el jueves 10 de diciembre |
 
 ## Fechas importantes
 
