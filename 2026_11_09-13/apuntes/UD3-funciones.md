@@ -50,12 +50,10 @@ Lo básico que hay que saber de la UD3. Cada apartado tiene la idea clave, lo qu
 
 ---
 
-## 4. Sobrecarga y recursividad
+## 4. Sobrecarga
 
-**En una frase:** la sobrecarga son varios métodos con el mismo nombre y distintos parámetros; la recursividad, un método que se llama a sí mismo.
+**En una frase:** la sobrecarga son varios métodos con el mismo nombre y distintos parámetros.
 
 **Lo que tienes que saber**
 
 - **Sobrecarga:** `media(double a, double b)` y `media(double a, double b, double c)` pueden convivir. Java elige según los argumentos. Cambiar solo el tipo de retorno no vale.
-- **Recursividad:** el método se llama a sí mismo con un problema más pequeño. Necesita un **caso base** (cuándo parar); sin él, no para nunca y da `StackOverflowError`.
-- Ejemplo: la suma de 1 a `n` es `n + suma(n - 1)`, y el caso base es `n == 0`.

@@ -155,7 +155,7 @@ for (int i = 0; i < notas.length; i++) {
 
 ## UD3 · Funciones
 
-### Métodos: parámetros, retorno, ámbito, sobrecarga y recursividad
+### Métodos: parámetros, retorno, ámbito y sobrecarga
 
 **13.** Este fragmento imprime `10`.
 
@@ -197,29 +197,17 @@ System.out.println(v[0]);
 
 *Por qué:* Cambiar solo el tipo de retorno no vale: Java no sabría cuál elegir con los mismos argumentos. `javac` da `method … is already defined`.
 
-**16.** Este fragmento imprime `10`.
+**16.** Un método `void` devuelve `0` cuando termina.
 
-```java
-static int suma(int n) {
-    if (n == 0) {
-        return 0;
-    }
-    return n + suma(n - 1);
-}
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
-// en el main:
-System.out.println(suma(4));
-```
+*Por qué:* `void` significa que **no devuelve nada**. En un método `void`, `return;`, sin valor, lo termina en ese momento.
+
+**17.** Dos métodos distintos pueden tener una variable con el mismo nombre sin que choquen.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
-*Por qué:* Es un método **recursivo**: se llama a sí mismo con un problema más pequeño. 4 + 3 + 2 + 1 + 0 = 10, y `n == 0` es el caso base, donde para.
-
-**17.** Un método recursivo sin caso base no para nunca y da `StackOverflowError`.
-
-**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
-
-*Por qué:* El **caso base** dice cuándo parar. Sin él, el método se llama a sí mismo una y otra vez, hasta que Java se queda sin espacio para tantas llamadas.
+*Por qué:* Cada una solo existe en su método: es su **ámbito**. Lo mismo pasa con una variable declarada en un `for`: solo existe dentro de ese bucle.
 
 ## UD4 · Arrays, cadenas y regex
 
