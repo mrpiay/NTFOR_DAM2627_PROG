@@ -6,6 +6,7 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 
 | Fecha | Qué cambia |
 |---|---|
+| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el simulacro y el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 29 nov | Simulacro del examen parcial (P2), con las respuestas debajo de cada pregunta: un banco de preguntas como las del examen para repasar ([programacion/simulacro-P2-PROG.md](programacion/simulacro-P2-PROG.md)) |
 | 29 nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 | 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
 | 17 nov | Soluciones del cuestionario C1 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones)). Las del C2 y el proyecto «CSV notas» completo, el martes 24 |
 | 17 nov | Semana del 23 al 27, de repaso: la guía de **ValoraPROG**, un programa en Java con menú en la terminal, de principio a fin ([2026_11_23-27](2026_11_23-27)) |
-| 16 nov | Los **cuestionarios (C)** son requisito de la **autoevaluación (R)**: sin todos los cuestionarios entregados, la autoevaluación (R) es un 0 |
 
 ## Fechas importantes
 
@@ -27,7 +27,7 @@ Todas las semanas con apuntes o actividades guiadas nuevas hay un cuestionario (
 | Martes 17 de noviembre | Se publica la solución de C1 |
 | Lunes 23 de noviembre, 23:59 | Entrega en Teams de los cuestionarios C2 y C3 (semanas del 9 al 13 y del 16 al 20), en una sola tarea |
 | Martes 24 de noviembre | Se publican las soluciones de C2 y C3 y la actividad guiada «CSV notas» terminada |
-| Miércoles 2 de diciembre (13:00, 13:50 y 14:40) | **P2** · examen parcial, en papel: todo lo de la 1ª evaluación que no evaluó Julia |
+| Miércoles 2 de diciembre (13:50 y 14:40) | **P2** · examen parcial, en papel: todo lo de la 1ª evaluación que no evaluó Julia |
 | Jueves 10 de diciembre (12:10, 13:00 y 13:50) | **F** · examen final de la 1ª evaluación |
 
 ## Programación
@@ -56,6 +56,7 @@ Junto a cada archivo, GitHub muestra cuándo cambió por última vez y qué se c
 | Del 9 al 13 de noviembre | [actividades](2026_11_09-13/actividades) | [apuntes](2026_11_09-13/apuntes) | [cuestionario](2026_11_09-13/cuestionario.md) | [soluciones](2026_11_09-13/soluciones) |
 | Del 16 al 20 de noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
 | Del 23 al 27 de noviembre | [actividades](2026_11_23-27/actividades) | — | — | — |
+| Del 30 de noviembre al 4 de diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
 
 ## Cómo usar los materiales
 
