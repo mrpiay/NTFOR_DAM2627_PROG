@@ -2,7 +2,7 @@
 
 Noventa preguntas para practicar, sin las respuestas. Tienen las mismas reglas que el examen y no tienen duración; el [simulacro](simulacro-P2-PROG.md) tiene el tamaño del examen. Las respuestas, con su explicación y dónde repasarlo, están en [banco-preguntas-PROG-solucion.md](banco-preguntas-PROG-solucion.md).
 
-- **Verdadero o falso** (1 punto): se marca V o F. Cada acierto suma 1 punto, cada error resta 0,5 y una pregunta en blanco vale 0. Los errores solo restan dentro de esta parte, que nunca baja de 0: no quitan puntos de unir pares. Conviene contestar aunque haya dudas: compensa en cuanto se acierta más de una de cada tres veces.
+- **Verdadero o falso** (1 punto): se marca V o F. Cada acierto suma 1 punto, cada error resta 0,5 y una pregunta en blanco vale 0. Los errores solo restan dentro de esta parte, que nunca baja de 0: no quitan puntos de unir pares.
 - **Unir pares** (1 punto): cada elemento de la izquierda va con uno de la derecha. La derecha tiene una opción de más, que no va con ninguno. Cada pareja bien unida vale 0,25, y las mal unidas no restan.
 
 Las preguntas de código son fragmentos cortos de Java que se leen; los que usan `Arrays`, `Pattern` o `Matcher` llevan sus `import`, aunque no se muestren. Las preguntas van agrupadas por unidad didáctica (UD) y tema.
