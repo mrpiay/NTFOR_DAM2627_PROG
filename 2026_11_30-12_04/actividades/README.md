@@ -6,8 +6,8 @@ Semana del examen parcial **P2**, el miércoles 2, en papel, con todo lo de la 1
 |---|---|
 | Miércoles 2, 13:00 | [1. El simulacro](#1-el-simulacro) |
 | Miércoles 2 (13:50 y 14:40) | Examen parcial **P2** |
-| Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) |
-| Viernes 4 | [3. El banco de preguntas](#3-el-banco-de-preguntas) y [4. Lo que se trabajó con Julia](#4-lo-que-se-trabajó-con-julia) |
+| Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraPROG, expresiones regulares y Ausencias](#3-valoraprog-expresiones-regulares-y-ausencias) |
+| Viernes 4 | [4. El banco de preguntas](#4-el-banco-de-preguntas) y [5. Lo que se trabajó con Julia](#5-lo-que-se-trabajó-con-julia) |
 
 ## 1. El simulacro
 
@@ -29,13 +29,21 @@ Las actividades guiadas (A) se califican una vez terminadas, en el ordenador de 
 | A1 · Java 0 | [Java 0](../../2026_11_02-06/actividades/Java%200.md) |
 | A2–A3 · Proyecto «CSV notas» | [CSV notas, pasos 1 a 10](../../2026_11_09-13/actividades/proyecto-PROG.md) y [expresiones regulares](../../2026_11_16-20/actividades/proyecto-PROG.md) |
 
-## 3. El banco de preguntas
+## 3. ValoraPROG, expresiones regulares y Ausencias
+
+Los programas de la [semana del 23 al 27](../../2026_11_23-27/actividades), que repasan y consolidan la evaluación. Por orden:
+
+1. Terminar [ValoraPROG](../../2026_11_23-27/actividades/guia-ValoraPROG.md) siguiendo su guía y compararlo con el [proyecto terminado](../../2026_11_23-27/actividades/ValoraPROG.zip).
+2. Hacer los [ejercicios de expresiones regulares y arrays](../../2026_11_23-27/actividades/ejercicios-regex.md), con el [ejercicio de matrices explicado](../../2026_11_23-27/actividades/repaso-arrays.md), y compararlos con el [proyecto resuelto](../../2026_11_23-27/actividades/regex.zip).
+3. Hacer [Ausencias](../../2026_11_23-27/actividades/ejercicio-ausencias.md) paso a paso, compilando y comprobando cada paso.
+
+## 4. El banco de preguntas
 
 1. Contestar el [banco de preguntas sin las respuestas](../../programacion/banco-preguntas.md), unidad por unidad, de la UD1 a la UD4.
 2. Corregirlo con las [respuestas y su explicación](../../programacion/banco-preguntas-solucion.md).
 3. De cada fallo, leer el apartado de los apuntes que cita la explicación.
 
-## 4. Lo que se trabajó con Julia
+## 5. Lo que se trabajó con Julia
 
 El examen final (F) también pregunta lo que se trabajó antes del 2 de noviembre.
 
