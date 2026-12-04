@@ -779,7 +779,8 @@ Crea el archivo **`Menu.java`**, en `src/dam`:
 | `public static final String[] CATEGORIAS = {…};` | Un array constante con los nombres de las categorías. Su posición es la columna de la matriz: `"Docente"` es la columna 0. Con `public`, `main` también lo puede usar: `Menu.CATEGORIAS` |
 | `public static void mostrarMenu()` | Una función sin parámetros y que no devuelve nada (`void`): solo escribe el menú |
 | `public static int leerEntero(Scanner teclado, String pregunta, int minimo, int maximo)` | Pregunta hasta que el número está entre `minimo` y `maximo` y lo **devuelve** (`return numero;`). Con 1 y 5 lee notas; con 1 y 10, pesos |
-| `while (!Calculos.estaEntre(numero, minimo, maximo))` | Repite mientras el número **no** (`!`) esté entre los límites. `numero` empieza en `minimo - 1`, fuera de los límites, así que pregunta al menos una vez |
+| `boolean valido = false;` y `while (!valido)` | `valido` dice si el último número escrito sirve. Empieza en `false`, así que pregunta al menos una vez, y el bucle se repite mientras **no** (`!`) sea válido |
+| `valido = Calculos.estaEntre(numero, minimo, maximo);` | Comprueba **una sola vez** si el número está entre los límites y guarda la respuesta. Con ella decide el `if` si avisa y el `while` si vuelve a preguntar |
 | `try { … } catch (NumberFormatException e) { … }` | Si `Integer.parseInt` recibe algo que no es un número, lanza esa excepción, y el `catch` la recoge en lugar de cerrar el programa |
 | `public static void nuevaValoracion(Scanner teclado, int[] fila)` | Rellena la fila que recibe. Como la fila es un array, lo que se guarda en ella queda en la matriz de `main` |
 | `public static void cambiarPesos(Scanner teclado, int[] pesos)` | Rellena el array que recibe, como `nuevaValoracion` con la fila: el cambio queda en el array de `main` |
@@ -845,15 +846,17 @@ public class Menu {
     // Pregunta hasta que se escribe un número entero entre minimo y maximo, y lo devuelve.
     // Sirve para las notas (del 1 al 5) y para los pesos (del 1 al 10)
     public static int leerEntero(Scanner teclado, String pregunta, int minimo, int maximo) {
-        int numero = minimo - 1;    // empieza fuera del rango: así pregunta al menos una vez
-        while (!Calculos.estaEntre(numero, minimo, maximo)) {
+        int numero = 0;
+        boolean valido = false;     // todavía no hay un número válido: así pregunta al menos una vez
+        while (!valido) {
             System.out.print(pregunta + " (" + minimo + "-" + maximo + "): ");
             try {
                 numero = Integer.parseInt(teclado.nextLine().trim());
             } catch (NumberFormatException e) {
                 numero = minimo - 1;    // no es un número: se trata como uno fuera del rango
             }
-            if (!Calculos.estaEntre(numero, minimo, maximo)) {
+            valido = Calculos.estaEntre(numero, minimo, maximo);
+            if (!valido) {
                 System.out.println("  Escribe un número del " + minimo + " al " + maximo + ".");
             }
         }
