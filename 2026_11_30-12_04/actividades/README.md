@@ -4,17 +4,18 @@ Semana del examen parcial **P2**, el miércoles 2, en papel, con todo lo de la 1
 
 | Cuándo | Qué se hace |
 |---|---|
-| Miércoles 2, 13:00 | [1. El simulacro](#1-el-simulacro) |
+| Miércoles 2, 13:00 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
 | Miércoles 2 (13:50 y 14:40) | Examen parcial **P2** |
 | Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraPROG, expresiones regulares y Ausencias](#3-valoraprog-expresiones-regulares-y-ausencias) |
-| Viernes 4 | [4. El banco de preguntas](#4-el-banco-de-preguntas) y [5. Lo que se trabajó con Julia](#5-lo-que-se-trabajó-con-julia) |
+| Viernes 4 | [1. El banco de preguntas](#1-el-banco-de-preguntas) y [4. Lo que se trabajó con Julia](#4-lo-que-se-trabajó-con-julia) |
 
-## 1. El simulacro
+## 1. El banco de preguntas
 
-El [simulacro](../../programacion/simulacro-P2-PROG.md) tiene el tamaño y las reglas del examen: 25 preguntas, 1 hora y 30 minutos, y con 20 puntos se obtiene un 10. En la sesión anterior al examen, se repasa:
+Las 25 primeras preguntas del banco son las del examen parcial, y las demás son del mismo tipo.
 
-1. Contestar cada pregunta antes de leer la respuesta que hay debajo.
-2. De cada fallo, leer su porqué y el apartado de los apuntes que cita.
+1. Contestar el [banco de preguntas sin las respuestas](../../programacion/banco-preguntas.md), empezando por las 25 del examen parcial.
+2. Corregirlo con las [respuestas y su explicación](../../programacion/banco-preguntas-solucion.md).
+3. De cada fallo, leer su explicación.
 
 ## 2. Terminar las actividades guiadas
 
@@ -37,13 +38,7 @@ Los programas de la [semana del 23 al 27](../../2026_11_23-27/actividades), que 
 2. Hacer los [ejercicios de expresiones regulares y arrays](../../2026_11_23-27/actividades/ejercicios-regex.md), con el [ejercicio de matrices explicado](../../2026_11_23-27/actividades/repaso-arrays.md), y compararlos con el [proyecto resuelto](../../2026_11_23-27/actividades/regex.zip).
 3. Hacer [Ausencias](../../2026_11_23-27/actividades/ejercicio-ausencias.md) paso a paso, compilando y comprobando cada paso.
 
-## 4. El banco de preguntas
-
-1. Contestar el [banco de preguntas sin las respuestas](../../programacion/banco-preguntas.md), unidad por unidad, de la UD1 a la UD4.
-2. Corregirlo con las [respuestas y su explicación](../../programacion/banco-preguntas-solucion.md).
-3. De cada fallo, leer el apartado de los apuntes que cita la explicación.
-
-## 5. Lo que se trabajó con Julia
+## 4. Lo que se trabajó con Julia
 
 El examen final (F) también pregunta lo que se trabajó antes del 2 de noviembre.
 

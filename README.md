@@ -6,9 +6,9 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 
 | Fecha | Qué cambia |
 |---|---|
-| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el simulacro y el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
+| 4 dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
+| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
-| 29 nov | Simulacro del examen parcial (P2), con las respuestas debajo de cada pregunta: un banco de preguntas como las del examen para repasar ([programacion/simulacro-P2-PROG.md](programacion/simulacro-P2-PROG.md)) |
 | 29 nov | Lo que se trabajó con Julia entra en el examen final (F), no en el examen parcial de esta semana ([repaso-julia/apuntes](repaso-julia/apuntes)) |
 | 27 nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)) |
 | 26 nov | Repaso de expresiones regulares y arrays: ejercicios resueltos y un proyecto para continuar ([2026_11_23-27/actividades/ejercicios-regex.md](2026_11_23-27/actividades/ejercicios-regex.md)) |
