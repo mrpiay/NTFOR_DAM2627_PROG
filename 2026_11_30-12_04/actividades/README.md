@@ -4,10 +4,10 @@ Semana del examen parcial **P2**, el miércoles 2, en papel, con todo lo de la 1
 
 | Cuándo | Qué se hace |
 |---|---|
-| Miércoles 2, 13:00 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
-| Miércoles 2 (13:50 y 14:40) | Examen parcial **P2** |
-| Jueves 3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraPROG, expresiones regulares y Ausencias](#3-valoraprog-expresiones-regulares-y-ausencias) |
-| Viernes 4 | [1. El banco de preguntas](#1-el-banco-de-preguntas) y [4. Lo que se trabajó con Julia](#4-lo-que-se-trabajó-con-julia) |
+| Miércoles&nbsp;2,&nbsp;13:00 | [1. El banco de preguntas](#1-el-banco-de-preguntas) |
+| Miércoles&nbsp;2 (13:50&nbsp;y&nbsp;14:40) | Examen parcial **P2** |
+| Jueves&nbsp;3 | [2. Terminar las actividades guiadas](#2-terminar-las-actividades-guiadas) y [3. ValoraPROG, expresiones regulares y Ausencias](#3-valoraprog-expresiones-regulares-y-ausencias) |
+| Viernes&nbsp;4 | [1. El banco de preguntas](#1-el-banco-de-preguntas) y [4. Lo que se trabajó con Julia](#4-lo-que-se-trabajó-con-julia) |
 
 ## 1. El banco de preguntas
 
