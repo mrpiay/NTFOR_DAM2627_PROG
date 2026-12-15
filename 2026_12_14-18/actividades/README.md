@@ -15,7 +15,7 @@ La web abarca el módulo entero; para esta semana bastan las páginas de la tabl
 ## Cómo se trabaja cada día
 
 1. Leer el apartado de los apuntes.
-2. Seguir la actividad paso a paso, en la terminal de Ubuntu y VS Code. Los proyectos se crean en `~/dam/prog`, como indica la web, y no en `~/dam2627/prog`, la carpeta de las semanas anteriores.
+2. Seguir la actividad paso a paso, en la terminal de Ubuntu y VS Code. Los proyectos se crean en `~/dam/prog`, como indica la web.
 3. Al final de cada paso, comprobar que sale lo que pone en «Comprueba que…» antes de pasar al siguiente. Si no sale, mirar la tabla «Si algo falla» de la actividad.
 4. Terminar con «Hazlo tú»: un cambio pequeño, sin copiar, con la solución en el desplegable.
 
