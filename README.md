@@ -6,6 +6,7 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 
 | Fecha | Qué cambia |
 |---|---|
+| 15 dic | Semana del 14 al 18 de diciembre: depurar y documentar, lanzar excepciones, y sobrecarga y recursividad, con los apuntes y las actividades de la [web del módulo](https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/) ([2026_12_14-18/actividades](2026_12_14-18/actividades)) |
 | 4 dic | El banco de preguntas empieza con las 25 preguntas del examen parcial, y las demás son del mismo tipo. Sustituye al simulacro: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Programación (PROG)**, con una carpeta por semana.
 | 23 nov | Soluciones de los cuestionarios C2 y C3 y el proyecto «CSV notas» completo ([2026_11_09-13/soluciones](2026_11_09-13/soluciones) y [2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
 | 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
 | 17 nov | Soluciones del cuestionario C1 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones)). Las del C2 y el proyecto «CSV notas» completo, el martes 24 |
-| 17 nov | Semana del 23 al 27, de repaso: la guía de **ValoraPROG**, un programa en Java con menú en la terminal, de principio a fin ([2026_11_23-27](2026_11_23-27)) |
 
 ## Fechas importantes
 
@@ -57,6 +57,7 @@ Junto a cada archivo, GitHub muestra cuándo cambió por última vez y qué se c
 | Del 16 al 20 de noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
 | Del 23 al 27 de noviembre | [actividades](2026_11_23-27/actividades) | — | — | — |
 | Del 30 de noviembre al 4 de diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
+| Del 14 al 18 de diciembre | [actividades](2026_12_14-18/actividades) | — | — | — |
 
 ## Cómo usar los materiales
 
