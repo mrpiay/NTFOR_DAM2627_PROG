@@ -1,23 +1,12 @@
 # Actividades · semana del 14 al 18 de diciembre
 
-Tres temas de la UD2 y la UD3 que completan la 1ª evaluación: depurar y documentar, lanzar excepciones, y sobrecarga y recursividad. Entran en la 2ª evaluación.
-
-Las clases se siguen con la [web del módulo](https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/). Cada día tiene su tema, sus apuntes y un programa pequeño que se crea desde cero:
+Tres programas pequeños, uno cada día. Se siguen paso a paso en la web.
 
 | Día | Tema | Apuntes | Actividad |
 |---|---|---|---|
-| Miércoles 16 | [1. Depurar y documentar](#1-miércoles-16--depurar-y-documentar) | [Depurar y documentar][ap-dep] | [A25 · `media-hasta-n`][a25] |
-| Jueves 17 | [2. Lanzar excepciones](#2-jueves-17--lanzar-excepciones-y-aserciones) | [UD2, apartado 6][ap-exc] | [A24 · `calificacion`][a24] |
-| Viernes 18 | [3. Sobrecarga y recursividad](#3-viernes-18--sobrecarga-y-recursividad) | [UD3, apartados 4 y 5][ap-sob] | [A32 · `calculos`][a32] |
-
-La web abarca el módulo entero; para esta semana bastan las páginas de la tabla. Esta semana no hay cuestionario ni entrega en Teams.
-
-## Cómo se trabaja cada día
-
-1. Leer el apartado de los apuntes.
-2. Seguir la actividad paso a paso, en la terminal de Ubuntu y VS Code. Los proyectos se crean en `~/dam/prog`, como indica la web.
-3. Al final de cada paso, comprobar que sale lo que pone en «Comprueba que…» antes de pasar al siguiente. Si no sale, mirar la tabla «Si algo falla» de la actividad.
-4. Terminar con «Hazlo tú»: un cambio pequeño, sin copiar, con la solución en el desplegable.
+| Miércoles&nbsp;16 | [1. Depurar y documentar](#1-miércoles-16--depurar-y-documentar) | [Depurar y documentar][ap-dep] | [A25][a25] |
+| Jueves&nbsp;17 | [2. Lanzar excepciones](#2-jueves-17--lanzar-excepciones-y-aserciones) | [UD2, apartado 6][ap-exc] | [A24][a24] |
+| Viernes&nbsp;18 | [3. Sobrecarga y recursividad](#3-viernes-18--sobrecarga-y-recursividad) | [UD3, apartados 4 y 5][ap-sob] | [A32][a32] |
 
 ## 1. Miércoles 16 · Depurar y documentar
 
@@ -55,14 +44,7 @@ Varios cálculos pequeños: el mayor de varios números, el factorial y la suma 
 
 **Al terminar se sabe:** qué método elige Java cuando varios tienen el mismo nombre, y seguir las llamadas de un método recursivo hasta su caso base.
 
-## Para estudiar
-
-De cada tema, por orden:
-
-1. Releer sus apuntes en la web.
-2. Pasar la «Lista final de comprobaciones» de la actividad con el programa propio.
-3. Explicar con palabras propias cada punto de «Al terminar se sabe», con el programa delante.
-4. Hacer los ejercicios de «Más práctica», al final de la actividad, primero sin mirar la solución: [de depurar y documentar][a25-m], [de excepciones][a24-m], y [de sobrecarga y recursividad][a32-m].
+Para practicar más: ejercicios [de depurar y documentar][a25-m], [de excepciones][a24-m] y [de sobrecarga y recursividad][a32-m].
 
 [ap-dep]: https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/UD2-control-de-flujo-y-excepciones/apuntes-depurar-y-documentar/
 [ap-dep1]: https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/UD2-control-de-flujo-y-excepciones/apuntes-depurar-y-documentar/#1-depurar-con-el-depurador
