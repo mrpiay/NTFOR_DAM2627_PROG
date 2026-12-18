@@ -46,6 +46,39 @@ Varios cálculos pequeños: el mayor de varios números, el factorial y la suma 
 
 Para practicar más: ejercicios [de depurar y documentar][a25-m], [de excepciones][a24-m] y [de sobrecarga y recursividad][a32-m].
 
+## 4. Viernes 18 · Dos proyectos
+
+Dos programas cortos con arrays. Se ejecutan desde la terminal, en esta carpeta: `java Rand10.java` y `java TheMentalist.java`.
+
+### `Rand10`: los dígitos del 0 al 9, sin repetir
+
+[`Rand10.java`](Rand10.java) llena un array de 10 posiciones con los dígitos del 0 al 9 en orden aleatorio, sin repetir ninguno. Sale:
+
+```
+[4, 2, 8, 0, 9, 5, 6, 7, 3, 1]
+```
+
+| Código | Qué hace |
+|---|---|
+| `r10[pos] = -1` | Rellena el array con −1, que no es un dígito. Un array de `int` empieza lleno de 0: el 0 ya estaría «dentro» y nunca se podría guardar |
+| `new Random(2627)` | La semilla: los números al azar salen siempre en el mismo orden, y el resultado es siempre el mismo |
+| `while (existe)` | Saca un número al azar hasta dar con uno que no esté en el array |
+| `for (int n : r10)` y `break` | Busca el número en el array y deja de buscar al encontrarlo |
+
+### `TheMentalist`: adivinar el número pensado
+
+[`TheMentalist.java`](TheMentalist.java) es la versión por consola de [The Mentalist](https://mrpiay.github.io/TheMentalist/). Se piensa un número del 0 al 63, el programa enseña seis tarjetas y pregunta en cuáles aparece. Con las respuestas, dice el número.
+
+Cada número del 0 al 63 es una suma de potencias de 2 distintas: 1, 2, 4, 8, 16 y 32. La tarjeta 1 tiene los números que llevan el 1 en su suma; la tarjeta 2, los que llevan el 2; y así hasta la 6, con el 32. Cada tarjeta empieza por su potencia de 2: sumando el primer número de las tarjetas en las que aparece, sale el número pensado. Por ejemplo, 42 = 32 + 8 + 2, y aparece en las tarjetas 2, 4 y 6.
+
+| Código | Qué hace |
+|---|---|
+| `int[][] tarjetas` | Las seis tarjetas, en un array de arrays: `tarjetas[i]` es la tarjeta `i + 1` |
+| `ArrayList<Integer> numeros` y `Collections.shuffle(numeros)` | Copia la tarjeta en una lista y la mezcla, para que el orden no dé pistas |
+| `printf("%3d ", …)` y `(j + 1) % 8 == 0` | Escribe cada número en 3 espacios y salta de línea cada 8: cuatro filas de ocho |
+| `while (!respuesta.equalsIgnoreCase("S") && …)` | Repite la pregunta hasta que la respuesta es S o N, en mayúscula o en minúscula |
+| `resultado += tarjetas[i][0]` | Si el número aparece, suma el primero de la tarjeta, su potencia de 2 |
+
 [ap-dep]: https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/UD2-control-de-flujo-y-excepciones/apuntes-depurar-y-documentar/
 [ap-dep1]: https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/UD2-control-de-flujo-y-excepciones/apuntes-depurar-y-documentar/#1-depurar-con-el-depurador
 [ap-dep2]: https://mrpiay.github.io/FPDAM/PROG/1a-evaluacion/UD2-control-de-flujo-y-excepciones/apuntes-depurar-y-documentar/#2-comentar-y-documentar-javadoc
